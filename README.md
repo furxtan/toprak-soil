@@ -29,18 +29,18 @@ Büyük platformdan önce, gerçekçi ve ölçülebilir bir ilk adım tanımland
 - Her kayıt kaynaklı; erişim düzeyi (tam metin / özet / künye) görünür; belirsiz bilgi "belirsiz" diye yazılır.
 - Yapay zekâ kanıt kaynağı değil, yardımcı araç (aday çıkarma ve biçim kontrolü).
 - Pestisit dozu veya uygulama önerisi vermez.
-- Temel: herboloji kitabında geliştirdiğim iddia ve kaynak kaydı şeması (bkz. `../herboloji-kitabi`).
+- Temel: herboloji kitabında geliştirdiğim iddia ve kaynak kaydı şeması (bkz. [herboloji-kitabi](https://github.com/furxtan/herboloji-kitabi)).
 - Yol haritası: şema v0 → pilot veri seti (~300 doğrulanmış kayıt; örnek konu: Trakya buğdayında sarı pas) → doğrulama betikleri → SQLite + arama ve 50 soruluk Türkçe değerlendirme seti.
 
 ## Bağlantılı çalışmalarım
 
-- **Kovan Takip** (`../kovan-takip`): Toprak'taki arıcılık modülü fikrinin çalışan ilk parçası sayılabilir.
-- **Herboloji kitabı** (`../herboloji-kitabi`): doğrulama yönteminin kaynağı.
-- **Mikoloji FX** (`../mikoloji-fx`): bitki koruma alanında kaynak etiketli eğitim içeriği deneyimi.
+- [**Kovan Takip**](https://github.com/furxtan/kovan-takip-sistemi): arıcılık modülü fikrine en yakın çalışmam. Demo aşamasında; Toprak ile bir bağlantısı henüz yok.
+- [**Herboloji kitabı**](https://github.com/furxtan/herboloji-kitabi): doğrulama yönteminin kaynağı.
+- [**Mikoloji FX**](https://github.com/furxtan/mikoloji-fx): bitki koruma alanında kaynak etiketli eğitim içeriği deneyimi.
 
 ## Durum (dürüst)
 
-Çalışan yazılım, veri tabanı veya kullanıcı yoktur. Bu klasör fikri ve planı belgeler.
+Çalışan yazılım, veri tabanı veya kullanıcı yoktur; pilot veri setine de başlanmadı. Bu depo fikri ve planı belgeler. (Son gözden geçirme: 23.12.2026)
 
 ## Yayınlanabilir dosyalar
 
